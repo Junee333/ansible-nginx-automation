@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ansible Nginx Automation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            text-align: center;
+            padding: 80px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            max-width: 650px;
+            margin: auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 { color: #2563eb; }
+        p { color: #444; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Nginx Deployment Successful!</h1>
+        <p>Automated using Ansible</p>
+        <p>Infrastructure as Code in action.</p>
+        <p>Managed Web Server: <span id="server"></span></p>
+    </div>
+
+    <script>
+        document.getElementById("server").textContent =
+            window.location.hostname;
+    </script>
+</body>
+</html>
+

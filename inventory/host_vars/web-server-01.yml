@@ -1,0 +1,7 @@
+---
+nginx_vhosts:
+  - listen: "80"
+    server_name: "server1.local"
+    root: "/var/www/html"
+    index: "index.html"
+    filename: "server1.local.conf"

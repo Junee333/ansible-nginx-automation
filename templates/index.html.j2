@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ansible Nginx Automation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            text-align: center;
+            padding: 80px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            max-width: 650px;
+            margin: auto;
+        }
+        h1 { color: #2563eb; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Nginx Deployment Successful!</h1>
+        <h2>Server: {{ inventory_hostname }}</h2>
+        <p>Server IP: {{ ansible_host }}</p>
+        <p>Managed automatically using Ansible.</p>
+        <p>Infrastructure as Code in action!</p>
+    </div>
+</body>
+</html>
+
